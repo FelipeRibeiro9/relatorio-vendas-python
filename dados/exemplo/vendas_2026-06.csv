@@ -1,0 +1,310 @@
+data;pedido;cliente;regiao;produto;categoria;quantidade;preco_unitario
+02/06/2026;PED-1705;Cliente 059;Nordeste;HD externo 2 TB;Armazenamento;1;529,90
+02/06/2026;PED-1705;Cliente 059;Nordeste;Cadeira ergonômica;Mobiliário;2;1290,00
+24/06/2026;PED-1706;Cliente 042;Nordeste;HD externo 2 TB;Armazenamento;1;529,90
+10/06/2026;PED-1707;Cliente 034;Sudeste;Cadeira ergonômica;Mobiliário;2;1290,00
+10/06/2026;PED-1707;Cliente 034;Sudeste;Headset USB;Periféricos;2;199,50
+10/06/2026;PED-1707;Cliente 034;Sudeste;SSD NVMe 1 TB;Armazenamento;1;449,00
+22/06/2026;PED-1708;Cliente 047;Norte;Cadeira ergonômica;Mobiliário;1;1290,00
+22/06/2026;PED-1708;Cliente 047;Norte;Desktop Ryzen 7;Computadores;2;5199,00
+14/06/2026;PED-1709;Cliente 019;Nordeste;Headset USB;Periféricos;3;199,50
+03/06/2026;PED-1710;Cliente 031;Sul;Desktop Ryzen 7;Computadores;4;5199,00
+09/06/2026;PED-1711;Cliente 006;Sudeste;Headset USB;Periféricos;4;199,50
+09/06/2026;PED-1711;Cliente 006;Sudeste;Cadeira ergonômica;Mobiliário;2;1290,00
+16/06/2026;PED-1712;Cliente 026;Sul;Desktop Ryzen 7;Computadores;2;5199,00
+08/06/2026;PED-1713;Cliente 005;Sudeste;SSD NVMe 1 TB;Armazenamento;1;449,00
+08/06/2026;PED-1713;Cliente 005;Sudeste;Mouse sem fio;Periféricos;4;119,90
+14/06/2026;PED-1714;Cliente 024;Sudeste;SSD NVMe 1 TB;Armazenamento;3;449,00
+14/06/2026;PED-1714;Cliente 024;Sudeste;Teclado mecânico ABNT2;Periféricos;2;289,90
+12/06/2026;PED-1715;Cliente 040;Nordeste;Cadeira ergonômica;Mobiliário;4;1290,00
+12/06/2026;PED-1715;Cliente 040;Nordeste;Headset USB;Periféricos;1;199,50
+27/06/2026;PED-1716;Cliente 015;Sudeste;Headset USB;Periféricos;1;199,50
+27/06/2026;PED-1716;Cliente 015;Sudeste;Mouse sem fio;Periféricos;1;119,90
+08/06/2026;PED-1717;Cliente 040;Centro-Oeste;Teclado mecânico ABNT2;Periféricos;1;289,90
+08/06/2026;PED-1717;Cliente 040;Centro-Oeste;SSD NVMe 1 TB;Armazenamento;3;449,00
+15/06/2026;PED-1718;Cliente 031;Sudeste;Desktop Ryzen 7;Computadores;2;5199,00
+07/06/2026;PED-1719;Cliente 035;Sul;Desktop Ryzen 7;Computadores;2;5199,00
+07/06/2026;PED-1719;Cliente 035;Sul;Notebook i5 16 GB;Computadores;1;4299,00
+13/06/2026;PED-1720;Cliente 038;Centro-Oeste;Teclado mecânico ABNT2;Periféricos;1;289,90
+13/06/2026;PED-1720;Cliente 038;Centro-Oeste;"Monitor 27"" QHD";Monitores;3;1649,00
+13/06/2026;PED-1720;Cliente 038;Centro-Oeste;Headset USB;Periféricos;2;199,50
+26/06/2026;PED-1721;Cliente 045;Sul;Notebook i5 16 GB;Computadores;1;4299,00
+03/06/2026;PED-1722;Cliente 025;Sul;SSD NVMe 1 TB;Armazenamento;3;449,00
+03/06/2026;PED-1722;Cliente 025;Sul;Mouse sem fio;Periféricos;4;119,90
+03/06/2026;PED-1722;Cliente 025;Sul;Teclado mecânico ABNT2;Periféricos;2;289,90
+13/06/2026;PED-1723;Cliente 033;Norte;SSD NVMe 1 TB;Armazenamento;4;449,00
+28/06/2026;PED-1724;Cliente 039;Sul;"Monitor 24"" Full HD";Monitores;4;899,00
+18/06/2026;PED-1725;Cliente 060;Nordeste;"Monitor 24"" Full HD";Monitores;3;899,00
+11/06/2026;PED-1726;Cliente 032;Sudeste;Teclado mecânico ABNT2;Periféricos;3;289,90
+22/06/2026;PED-1727;Cliente 023;Sudeste;"Monitor 24"" Full HD";Monitores;3;899,00
+22/06/2026;PED-1727;Cliente 023;Sudeste;Desktop Ryzen 7;Computadores;1;5199,00
+21/06/2026;PED-1728;Cliente 017;Centro-Oeste;Desktop Ryzen 7;Computadores;3;5199,00
+08/06/2026;PED-1729;Cliente 010;Sudeste;Headset USB;Periféricos;4;199,50
+08/06/2026;PED-1729;Cliente 010;Sudeste;Mouse sem fio;Periféricos;2;119,90
+14/06/2026;PED-1730;Cliente 016;Sul;"Monitor 27"" QHD";Monitores;4;1649,00
+14/06/2026;PED-1730;Cliente 016;Sul;SSD NVMe 1 TB;Armazenamento;2;449,00
+07/06/2026;PED-1731;Cliente 042;Sudeste;"Monitor 24"" Full HD";Monitores;2;899,00
+07/06/2026;PED-1731;Cliente 042;Sudeste;Headset USB;Periféricos;4;199,50
+07/06/2026;PED-1731;Cliente 042;Sudeste;"Monitor 27"" QHD";Monitores;2;1649,00
+21/06/2026;PED-1732;Cliente 060;Sul;SSD NVMe 1 TB;Armazenamento;1;449,00
+18/06/2026;PED-1733;Cliente 035;Centro-Oeste;Headset USB;Periféricos;3;199,50
+27/06/2026;PED-1734;Cliente 057;Sudeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+14/06/2026;PED-1735;Cliente 020;Sudeste;"Monitor 27"" QHD";Monitores;1;1649,00
+14/06/2026;PED-1735;Cliente 020;Sudeste;Headset USB;Periféricos;2;199,50
+14/06/2026;PED-1735;Cliente 020;Sudeste;"Monitor 24"" Full HD";Monitores;2;899,00
+01/06/2026;PED-1736;Cliente 049;Norte;"Monitor 27"" QHD";Monitores;2;1649,00
+01/06/2026;PED-1736;Cliente 049;Norte;"Monitor 24"" Full HD";Monitores;1;899,00
+01/06/2026;PED-1736;Cliente 049;Norte;Desktop Ryzen 7;Computadores;3;5199,00
+03/06/2026;PED-1737;Cliente 045;Nordeste;Desktop Ryzen 7;Computadores;4;5199,00
+23/06/2026;PED-1738;Cliente 042;Sudeste;Notebook i5 16 GB;Computadores;2;4299,00
+23/06/2026;PED-1738;Cliente 042;Sudeste;Cadeira ergonômica;Mobiliário;2;1290,00
+07/06/2026;PED-1739;Cliente 015;Sudeste;"Monitor 27"" QHD";Monitores;4;1649,00
+08/06/2026;PED-1740;Cliente 048;Nordeste;"Monitor 24"" Full HD";Monitores;1;899,00
+06/06/2026;PED-1741;Cliente 060;Norte;Cadeira ergonômica;Mobiliário;3;1290,00
+06/06/2026;PED-1741;Cliente 060;Norte;Notebook i5 16 GB;Computadores;4;4299,00
+08/06/2026;PED-1742;Cliente 028;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+24/06/2026;PED-1743;Cliente 021;Sudeste;Cadeira ergonômica;Mobiliário;1;1290,00
+24/06/2026;PED-1743;Cliente 021;Sudeste;Desktop Ryzen 7;Computadores;4;5199,00
+24/06/2026;PED-1743;Cliente 021;Sudeste;Teclado mecânico ABNT2;Periféricos;4;289,90
+27/06/2026;PED-1744;Cliente 057;Sudeste;Desktop Ryzen 7;Computadores;4;5199,00
+24/06/2026;PED-1745;Cliente 003;Sul;Teclado mecânico ABNT2;Periféricos;4;289,90
+24/06/2026;PED-1745;Cliente 003;Sul;"Monitor 24"" Full HD";Monitores;4;899,00
+24/06/2026;PED-1745;Cliente 003;Sul;"Monitor 27"" QHD";Monitores;3;1649,00
+25/06/2026;PED-1746;Cliente 053;Sudeste;HD externo 2 TB;Armazenamento;3;529,90
+20/06/2026;PED-1747;Cliente 059;Sudeste;Headset USB;Periféricos;1;199,50
+20/06/2026;PED-1747;Cliente 059;Sudeste;Notebook i5 16 GB;Computadores;1;4299,00
+20/06/2026;PED-1747;Cliente 059;Sudeste;Desktop Ryzen 7;Computadores;2;5199,00
+25/06/2026;PED-1748;Cliente 038;Centro-Oeste;Desktop Ryzen 7;Computadores;4;5199,00
+25/06/2026;PED-1748;Cliente 038;Centro-Oeste;Headset USB;Periféricos;3;199,50
+25/06/2026;PED-1748;Cliente 038;Centro-Oeste;HD externo 2 TB;Armazenamento;4;529,90
+01/06/2026;PED-1749;Cliente 012;Sul;"Monitor 24"" Full HD";Monitores;3;899,00
+01/06/2026;PED-1749;Cliente 012;Sul;Notebook i5 16 GB;Computadores;3;4299,00
+01/06/2026;PED-1749;Cliente 012;Sul;Mouse sem fio;Periféricos;2;119,90
+23/06/2026;PED-1750;Cliente 047;Sudeste;Notebook i5 16 GB;Computadores;3;4299,00
+03/06/2026;PED-1751;Cliente 034;Nordeste;Desktop Ryzen 7;Computadores;4;5199,00
+03/06/2026;PED-1751;Cliente 034;Nordeste;Headset USB;Periféricos;1;199,50
+03/06/2026;PED-1751;Cliente 034;Nordeste;HD externo 2 TB;Armazenamento;2;529,90
+11/06/2026;PED-1752;Cliente 037;Centro-Oeste;Headset USB;Periféricos;2;199,50
+06/06/2026;PED-1753;Cliente 050;Nordeste;"Monitor 27"" QHD";Monitores;4;1649,00
+06/06/2026;PED-1753;Cliente 050;Nordeste;Cadeira ergonômica;Mobiliário;3;1290,00
+21/06/2026;PED-1754;Cliente 012;Sudeste;"Monitor 24"" Full HD";Monitores;1;899,00
+20/06/2026;PED-1755;Cliente 049;Sudeste;Notebook i5 16 GB;Computadores;1;4299,00
+20/06/2026;PED-1755;Cliente 049;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+08/06/2026;PED-1756;Cliente 014;Sul;Notebook i5 16 GB;Computadores;4;4299,00
+08/06/2026;PED-1756;Cliente 014;Sul;HD externo 2 TB;Armazenamento;1;529,90
+20/06/2026;PED-1757;Cliente 039;Sudeste;"Monitor 27"" QHD";Monitores;1;1649,00
+20/06/2026;PED-1757;Cliente 039;Sudeste;Desktop Ryzen 7;Computadores;2;5199,00
+20/06/2026;PED-1757;Cliente 039;Sudeste;"Monitor 24"" Full HD";Monitores;2;899,00
+02/06/2026;PED-1758;Cliente 042;Sudeste;Teclado mecânico ABNT2;Periféricos;3;289,90
+11/06/2026;PED-1759;Cliente 059;Sudeste;HD externo 2 TB;Armazenamento;2;529,90
+06/06/2026;PED-1760;Cliente 044;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+06/06/2026;PED-1760;Cliente 044;Sudeste;Desktop Ryzen 7;Computadores;3;5199,00
+06/06/2026;PED-1760;Cliente 044;Sudeste;Headset USB;Periféricos;1;199,50
+03/06/2026;PED-1761;Cliente 050;Sudeste;HD externo 2 TB;Armazenamento;4;529,90
+03/06/2026;PED-1761;Cliente 050;Sudeste;Mouse sem fio;Periféricos;1;119,90
+10/06/2026;PED-1762;Cliente 031;Sudeste;"Monitor 27"" QHD";Monitores;2;1649,00
+10/06/2026;PED-1762;Cliente 031;Sudeste;SSD NVMe 1 TB;Armazenamento;2;449,00
+10/06/2026;PED-1762;Cliente 031;Sudeste;HD externo 2 TB;Armazenamento;1;529,90
+04/06/2026;PED-1763;Cliente 037;Nordeste;Desktop Ryzen 7;Computadores;3;5199,00
+04/06/2026;PED-1763;Cliente 037;Nordeste;Mouse sem fio;Periféricos;4;119,90
+04/06/2026;PED-1763;Cliente 037;Nordeste;Notebook i5 16 GB;Computadores;3;4299,00
+09/06/2026;PED-1764;Cliente 034;Sul;SSD NVMe 1 TB;Armazenamento;4;449,00
+09/06/2026;PED-1764;Cliente 034;Sul;Headset USB;Periféricos;4;199,50
+09/06/2026;PED-1764;Cliente 034;Sul;Notebook i5 16 GB;Computadores;2;4299,00
+20/06/2026;PED-1765;Cliente 015;Nordeste;Teclado mecânico ABNT2;Periféricos;1;289,90
+01/06/2026;PED-1766;Cliente 030;Sul;"Monitor 24"" Full HD";Monitores;4;899,00
+14/06/2026;PED-1767;Cliente 003;Sudeste;"Monitor 24"" Full HD";Monitores;3;899,00
+14/06/2026;PED-1767;Cliente 003;Sudeste;Teclado mecânico ABNT2;Periféricos;3;289,90
+14/06/2026;PED-1767;Cliente 003;Sudeste;Cadeira ergonômica;Mobiliário;1;1290,00
+10/06/2026;PED-1768;Cliente 020;Sul;Teclado mecânico ABNT2;Periféricos;3;289,90
+10/06/2026;PED-1768;Cliente 020;Sul;Mouse sem fio;Periféricos;3;119,90
+13/06/2026;PED-1769;Cliente 047;Sul;Headset USB;Periféricos;2;199,50
+11/06/2026;PED-1770;Cliente 054;Sudeste;Notebook i5 16 GB;Computadores;2;4299,00
+11/06/2026;PED-1770;Cliente 054;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+11/06/2026;PED-1770;Cliente 054;Sudeste;Teclado mecânico ABNT2;Periféricos;2;289,90
+21/06/2026;PED-1771;Cliente 030;Centro-Oeste;SSD NVMe 1 TB;Armazenamento;1;449,00
+21/06/2026;PED-1771;Cliente 030;Centro-Oeste;Notebook i5 16 GB;Computadores;3;4299,00
+21/06/2026;PED-1771;Cliente 030;Centro-Oeste;HD externo 2 TB;Armazenamento;3;529,90
+18/06/2026;PED-1772;Cliente 035;Sudeste;SSD NVMe 1 TB;Armazenamento;2;449,00
+18/06/2026;PED-1772;Cliente 035;Sudeste;Cadeira ergonômica;Mobiliário;3;1290,00
+18/06/2026;PED-1772;Cliente 035;Sudeste;Mouse sem fio;Periféricos;1;119,90
+11/06/2026;PED-1773;Cliente 025;Sul;Cadeira ergonômica;Mobiliário;4;1290,00
+06/06/2026;PED-1774;Cliente 039;Sudeste;SSD NVMe 1 TB;Armazenamento;3;449,00
+06/06/2026;PED-1774;Cliente 039;Sudeste;Teclado mecânico ABNT2;Periféricos;4;289,90
+03/06/2026;PED-1775;Cliente 032;Centro-Oeste;Notebook i5 16 GB;Computadores;2;4299,00
+03/06/2026;PED-1775;Cliente 032;Centro-Oeste;"Monitor 27"" QHD";Monitores;3;1649,00
+06/06/2026;PED-1776;Cliente 008;Sudeste;"Monitor 24"" Full HD";Monitores;1;899,00
+15/06/2026;PED-1777;Cliente 033;Sudeste;Desktop Ryzen 7;Computadores;2;5199,00
+15/06/2026;PED-1777;Cliente 033;Sudeste;Headset USB;Periféricos;3;199,50
+16/06/2026;PED-1778;Cliente 047;Centro-Oeste;SSD NVMe 1 TB;Armazenamento;1;449,00
+16/06/2026;PED-1778;Cliente 047;Centro-Oeste;Headset USB;Periféricos;2;199,50
+07/06/2026;PED-1779;Cliente 047;Sudeste;Desktop Ryzen 7;Computadores;1;5199,00
+07/06/2026;PED-1779;Cliente 047;Sudeste;Mouse sem fio;Periféricos;3;119,90
+02/06/2026;PED-1780;Cliente 044;Nordeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+02/06/2026;PED-1781;Cliente 007;Sul;"Monitor 27"" QHD";Monitores;2;1649,00
+02/06/2026;PED-1781;Cliente 007;Sul;Teclado mecânico ABNT2;Periféricos;3;289,90
+02/06/2026;PED-1781;Cliente 007;Sul;Cadeira ergonômica;Mobiliário;2;1290,00
+07/06/2026;PED-1782;Cliente 019;Sudeste;Notebook i5 16 GB;Computadores;3;4299,00
+07/06/2026;PED-1782;Cliente 019;Sudeste;Mouse sem fio;Periféricos;2;119,90
+06/06/2026;PED-1783;Cliente 018;Sudeste;Desktop Ryzen 7;Computadores;2;5199,00
+06/06/2026;PED-1783;Cliente 018;Sudeste;Cadeira ergonômica;Mobiliário;3;1290,00
+06/06/2026;PED-1783;Cliente 018;Sudeste;Mouse sem fio;Periféricos;3;119,90
+09/06/2026;PED-1784;Cliente 010;Centro-Oeste;Cadeira ergonômica;Mobiliário;2;1290,00
+09/06/2026;PED-1784;Cliente 010;Centro-Oeste;"Monitor 24"" Full HD";Monitores;1;899,00
+10/06/2026;PED-1785;Cliente 040;Centro-Oeste;Notebook i5 16 GB;Computadores;1;4299,00
+10/06/2026;PED-1785;Cliente 040;Centro-Oeste;Teclado mecânico ABNT2;Periféricos;4;289,90
+10/06/2026;PED-1785;Cliente 040;Centro-Oeste;Headset USB;Periféricos;1;199,50
+04/06/2026;PED-1786;Cliente 025;Sudeste;HD externo 2 TB;Armazenamento;4;529,90
+04/06/2026;PED-1786;Cliente 025;Sudeste;Headset USB;Periféricos;3;199,50
+10/06/2026;PED-1787;Cliente 022;Nordeste;Desktop Ryzen 7;Computadores;2;5199,00
+10/06/2026;PED-1787;Cliente 022;Nordeste;Mouse sem fio;Periféricos;1;119,90
+10/06/2026;PED-1787;Cliente 022;Nordeste;Notebook i5 16 GB;Computadores;4;4299,00
+04/06/2026;PED-1788;Cliente 030;Sudeste;Notebook i5 16 GB;Computadores;2;4299,00
+04/06/2026;PED-1788;Cliente 030;Sudeste;Cadeira ergonômica;Mobiliário;2;1290,00
+04/06/2026;PED-1788;Cliente 030;Sudeste;"Monitor 24"" Full HD";Monitores;3;899,00
+12/06/2026;PED-1789;Cliente 026;Sudeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+12/06/2026;PED-1789;Cliente 026;Sudeste;Cadeira ergonômica;Mobiliário;1;1290,00
+12/06/2026;PED-1789;Cliente 026;Sudeste;Notebook i5 16 GB;Computadores;1;4299,00
+16/06/2026;PED-1790;Cliente 008;Sudeste;Headset USB;Periféricos;3;199,50
+16/06/2026;PED-1790;Cliente 008;Sudeste;"Monitor 27"" QHD";Monitores;2;1649,00
+17/06/2026;PED-1791;Cliente 007;Sudeste;Mouse sem fio;Periféricos;3;119,90
+17/06/2026;PED-1791;Cliente 007;Sudeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+17/06/2026;PED-1791;Cliente 007;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+19/06/2026;PED-1792;Cliente 027;Sudeste;Desktop Ryzen 7;Computadores;2;5199,00
+16/06/2026;PED-1793;Cliente 025;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+26/06/2026;PED-1794;Cliente 028;Sul;Desktop Ryzen 7;Computadores;2;5199,00
+26/06/2026;PED-1794;Cliente 028;Sul;"Monitor 24"" Full HD";Monitores;1;899,00
+24/06/2026;PED-1795;Cliente 060;Nordeste;Mouse sem fio;Periféricos;3;119,90
+24/06/2026;PED-1795;Cliente 060;Nordeste;Notebook i5 16 GB;Computadores;1;4299,00
+27/06/2026;PED-1796;Cliente 029;Sudeste;Mouse sem fio;Periféricos;4;119,90
+27/06/2026;PED-1796;Cliente 029;Sudeste;Cadeira ergonômica;Mobiliário;3;1290,00
+16/06/2026;PED-1797;Cliente 042;Sul;"Monitor 24"" Full HD";Monitores;2;899,00
+19/06/2026;PED-1798;Cliente 058;Nordeste;Headset USB;Periféricos;2;199,50
+15/06/2026;PED-1799;Cliente 035;Sudeste;Cadeira ergonômica;Mobiliário;2;1290,00
+15/06/2026;PED-1799;Cliente 035;Sudeste;Notebook i5 16 GB;Computadores;3;4299,00
+15/06/2026;PED-1799;Cliente 035;Sudeste;"Monitor 24"" Full HD";Monitores;3;899,00
+19/06/2026;PED-1800;Cliente 051;Centro-Oeste;HD externo 2 TB;Armazenamento;1;529,90
+19/06/2026;PED-1800;Cliente 051;Centro-Oeste;SSD NVMe 1 TB;Armazenamento;1;449,00
+20/06/2026;PED-1801;Cliente 033;Sudeste;"Monitor 27"" QHD";Monitores;1;1649,00
+12/06/2026;PED-1802;Cliente 058;Sul;Teclado mecânico ABNT2;Periféricos;3;289,90
+04/06/2026;PED-1803;Cliente 056;Sudeste;"Monitor 24"" Full HD";Monitores;4;899,00
+23/06/2026;PED-1804;Cliente 038;Sudeste;HD externo 2 TB;Armazenamento;4;529,90
+23/06/2026;PED-1804;Cliente 038;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+18/06/2026;PED-1805;Cliente 014;Sul;Headset USB;Periféricos;4;199,50
+18/06/2026;PED-1805;Cliente 014;Sul;"Monitor 24"" Full HD";Monitores;3;899,00
+27/06/2026;PED-1806;Cliente 027;Sudeste;Headset USB;Periféricos;1;199,50
+27/06/2026;PED-1806;Cliente 027;Sudeste;Cadeira ergonômica;Mobiliário;1;1290,00
+27/06/2026;PED-1806;Cliente 027;Sudeste;Teclado mecânico ABNT2;Periféricos;2;289,90
+24/06/2026;PED-1807;Cliente 057;Sul;Headset USB;Periféricos;2;199,50
+24/06/2026;PED-1807;Cliente 057;Sul;Mouse sem fio;Periféricos;4;119,90
+28/06/2026;PED-1808;Cliente 030;Centro-Oeste;Cadeira ergonômica;Mobiliário;4;1290,00
+28/06/2026;PED-1808;Cliente 030;Centro-Oeste;HD externo 2 TB;Armazenamento;4;529,90
+28/06/2026;PED-1808;Cliente 030;Centro-Oeste;Headset USB;Periféricos;4;199,50
+13/06/2026;PED-1809;Cliente 023;Sudeste;Cadeira ergonômica;Mobiliário;4;1290,00
+13/06/2026;PED-1809;Cliente 023;Sudeste;Teclado mecânico ABNT2;Periféricos;2;289,90
+23/06/2026;PED-1810;Cliente 033;Sudeste;Cadeira ergonômica;Mobiliário;1;1290,00
+23/06/2026;PED-1810;Cliente 033;Sudeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+23/06/2026;PED-1810;Cliente 033;Sudeste;Teclado mecânico ABNT2;Periféricos;3;289,90
+04/06/2026;PED-1811;Cliente 038;Sul;Mouse sem fio;Periféricos;4;119,90
+04/06/2026;PED-1811;Cliente 038;Sul;Headset USB;Periféricos;1;199,50
+04/06/2026;PED-1811;Cliente 038;Sul;"Monitor 27"" QHD";Monitores;1;1649,00
+08/06/2026;PED-1812;Cliente 031;Sul;Mouse sem fio;Periféricos;1;119,90
+08/06/2026;PED-1812;Cliente 031;Sul;Desktop Ryzen 7;Computadores;3;5199,00
+08/06/2026;PED-1812;Cliente 031;Sul;"Monitor 27"" QHD";Monitores;1;1649,00
+16/06/2026;PED-1813;Cliente 030;Sul;Cadeira ergonômica;Mobiliário;4;1290,00
+16/06/2026;PED-1813;Cliente 030;Sul;SSD NVMe 1 TB;Armazenamento;3;449,00
+26/06/2026;PED-1814;Cliente 019;Sudeste;Cadeira ergonômica;Mobiliário;3;1290,00
+24/06/2026;PED-1815;Cliente 051;Sul;Notebook i5 16 GB;Computadores;2;4299,00
+19/06/2026;PED-1816;Cliente 004;Sul;Cadeira ergonômica;Mobiliário;3;1290,00
+19/06/2026;PED-1816;Cliente 004;Sul;Teclado mecânico ABNT2;Periféricos;4;289,90
+03/06/2026;PED-1817;Cliente 009;Sul;"Monitor 27"" QHD";Monitores;3;1649,00
+03/06/2026;PED-1817;Cliente 009;Sul;Headset USB;Periféricos;3;199,50
+28/06/2026;PED-1818;Cliente 017;Sudeste;Cadeira ergonômica;Mobiliário;2;1290,00
+19/06/2026;PED-1819;Cliente 048;Sudeste;SSD NVMe 1 TB;Armazenamento;3;449,00
+19/06/2026;PED-1819;Cliente 048;Sudeste;Headset USB;Periféricos;2;199,50
+16/06/2026;PED-1820;Cliente 012;Nordeste;SSD NVMe 1 TB;Armazenamento;1;449,00
+05/06/2026;PED-1821;Cliente 039;Centro-Oeste;Notebook i5 16 GB;Computadores;4;4299,00
+25/06/2026;PED-1822;Cliente 025;Sudeste;Headset USB;Periféricos;3;199,50
+25/06/2026;PED-1822;Cliente 025;Sudeste;"Monitor 24"" Full HD";Monitores;1;899,00
+21/06/2026;PED-1823;Cliente 017;Nordeste;Teclado mecânico ABNT2;Periféricos;2;289,90
+15/06/2026;PED-1824;Cliente 026;Sul;Desktop Ryzen 7;Computadores;4;5199,00
+15/06/2026;PED-1824;Cliente 026;Sul;"Monitor 24"" Full HD";Monitores;4;899,00
+16/06/2026;PED-1825;Cliente 017;Sudeste;Teclado mecânico ABNT2;Periféricos;4;289,90
+16/06/2026;PED-1825;Cliente 017;Sudeste;"Monitor 27"" QHD";Monitores;4;1649,00
+22/06/2026;PED-1826;Cliente 021;Norte;Teclado mecânico ABNT2;Periféricos;4;289,90
+22/06/2026;PED-1826;Cliente 021;Norte;Mouse sem fio;Periféricos;3;119,90
+22/06/2026;PED-1826;Cliente 021;Norte;SSD NVMe 1 TB;Armazenamento;3;449,00
+09/06/2026;PED-1827;Cliente 018;Nordeste;Cadeira ergonômica;Mobiliário;4;1290,00
+09/06/2026;PED-1827;Cliente 018;Nordeste;HD externo 2 TB;Armazenamento;2;529,90
+24/06/2026;PED-1828;Cliente 044;Sul;Desktop Ryzen 7;Computadores;3;5199,00
+22/06/2026;PED-1829;Cliente 045;Norte;Desktop Ryzen 7;Computadores;1;5199,00
+22/06/2026;PED-1829;Cliente 045;Norte;Teclado mecânico ABNT2;Periféricos;1;289,90
+01/06/2026;PED-1830;Cliente 027;Sudeste;Notebook i5 16 GB;Computadores;3;4299,00
+08/06/2026;PED-1831;Cliente 047;Sudeste;Teclado mecânico ABNT2;Periféricos;1;289,90
+20/06/2026;PED-1832;Cliente 006;Sudeste;"Monitor 24"" Full HD";Monitores;1;899,00
+20/06/2026;PED-1832;Cliente 006;Sudeste;Mouse sem fio;Periféricos;2;119,90
+20/06/2026;PED-1832;Cliente 006;Sudeste;Desktop Ryzen 7;Computadores;4;5199,00
+22/06/2026;PED-1833;Cliente 049;Centro-Oeste;Headset USB;Periféricos;3;199,50
+22/06/2026;PED-1833;Cliente 049;Centro-Oeste;Mouse sem fio;Periféricos;3;119,90
+22/06/2026;PED-1833;Cliente 049;Centro-Oeste;Cadeira ergonômica;Mobiliário;4;1290,00
+22/06/2026;PED-1834;Cliente 060;Sudeste;"Monitor 27"" QHD";Monitores;3;1649,00
+22/06/2026;PED-1834;Cliente 060;Sudeste;HD externo 2 TB;Armazenamento;3;529,90
+06/06/2026;PED-1835;Cliente 050;Sudeste;HD externo 2 TB;Armazenamento;4;529,90
+11/06/2026;PED-1836;Cliente 004;Sudeste;Headset USB;Periféricos;1;199,50
+11/06/2026;PED-1836;Cliente 004;Sudeste;Notebook i5 16 GB;Computadores;4;4299,00
+07/06/2026;PED-1837;Cliente 040;Sudeste;Notebook i5 16 GB;Computadores;4;4299,00
+07/06/2026;PED-1837;Cliente 040;Sudeste;Mouse sem fio;Periféricos;2;119,90
+07/06/2026;PED-1837;Cliente 040;Sudeste;Headset USB;Periféricos;1;199,50
+15/06/2026;PED-1838;Cliente 046;Sudeste;Mouse sem fio;Periféricos;1;119,90
+19/06/2026;PED-1839;Cliente 047;Sudeste;Teclado mecânico ABNT2;Periféricos;2;289,90
+19/06/2026;PED-1839;Cliente 047;Sudeste;Notebook i5 16 GB;Computadores;1;4299,00
+02/06/2026;PED-1840;Cliente 043;Sudeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+19/06/2026;PED-1841;Cliente 001;Sul;Notebook i5 16 GB;Computadores;4;4299,00
+19/06/2026;PED-1841;Cliente 001;Sul;HD externo 2 TB;Armazenamento;1;529,90
+18/06/2026;PED-1842;Cliente 015;Sudeste;Notebook i5 16 GB;Computadores;3;4299,00
+18/06/2026;PED-1842;Cliente 015;Sudeste;Mouse sem fio;Periféricos;3;119,90
+18/06/2026;PED-1842;Cliente 015;Sudeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+02/06/2026;PED-1843;Cliente 041;Norte;Mouse sem fio;Periféricos;1;119,90
+02/06/2026;PED-1843;Cliente 041;Norte;SSD NVMe 1 TB;Armazenamento;4;449,00
+02/06/2026;PED-1843;Cliente 041;Norte;Desktop Ryzen 7;Computadores;3;5199,00
+21/06/2026;PED-1844;Cliente 013;Sudeste;HD externo 2 TB;Armazenamento;2;529,90
+10/06/2026;PED-1845;Cliente 045;Sudeste;SSD NVMe 1 TB;Armazenamento;4;449,00
+03/06/2026;PED-1846;Cliente 057;Sul;"Monitor 24"" Full HD";Monitores;2;899,00
+03/06/2026;PED-1846;Cliente 057;Sul;Headset USB;Periféricos;1;199,50
+03/06/2026;PED-1846;Cliente 057;Sul;Teclado mecânico ABNT2;Periféricos;2;289,90
+16/06/2026;PED-1847;Cliente 025;Sudeste;"Monitor 27"" QHD";Monitores;1;1649,00
+16/06/2026;PED-1847;Cliente 025;Sudeste;Notebook i5 16 GB;Computadores;1;4299,00
+16/06/2026;PED-1847;Cliente 025;Sudeste;Desktop Ryzen 7;Computadores;3;5199,00
+02/06/2026;PED-1848;Cliente 022;Nordeste;HD externo 2 TB;Armazenamento;1;529,90
+07/06/2026;PED-1849;Cliente 052;Sul;Notebook i5 16 GB;Computadores;2;4299,00
+07/06/2026;PED-1849;Cliente 052;Sul;Desktop Ryzen 7;Computadores;1;5199,00
+07/06/2026;PED-1849;Cliente 052;Sul;Headset USB;Periféricos;1;199,50
+24/06/2026;PED-1850;Cliente 010;Sul;Notebook i5 16 GB;Computadores;1;4299,00
+08/06/2026;PED-1851;Cliente 045;Sul;Headset USB;Periféricos;1;199,50
+10/06/2026;PED-1852;Cliente 053;Nordeste;Cadeira ergonômica;Mobiliário;1;1290,00
+10/06/2026;PED-1852;Cliente 053;Nordeste;Headset USB;Periféricos;1;199,50
+04/06/2026;PED-1853;Cliente 032;Sul;"Monitor 24"" Full HD";Monitores;4;899,00
+04/06/2026;PED-1853;Cliente 032;Sul;Mouse sem fio;Periféricos;3;119,90
+04/06/2026;PED-1853;Cliente 032;Sul;Cadeira ergonômica;Mobiliário;4;1290,00
+11/06/2026;PED-1854;Cliente 008;Norte;Desktop Ryzen 7;Computadores;2;5199,00
+11/06/2026;PED-1854;Cliente 008;Norte;Headset USB;Periféricos;1;199,50
+11/06/2026;PED-1854;Cliente 008;Norte;SSD NVMe 1 TB;Armazenamento;2;449,00
+11/06/2026;PED-1855;Cliente 005;Sudeste;HD externo 2 TB;Armazenamento;2;529,90
+23/06/2026;PED-1856;Cliente 024;Sul;"Monitor 24"" Full HD";Monitores;2;899,00
+23/06/2026;PED-1856;Cliente 024;Sul;Teclado mecânico ABNT2;Periféricos;1;289,90
+26/06/2026;PED-1857;Cliente 055;Sul;Headset USB;Periféricos;4;199,50
+26/06/2026;PED-1857;Cliente 055;Sul;Teclado mecânico ABNT2;Periféricos;1;289,90
+01/06/2026;PED-1858;Cliente 001;Sudeste;Cadeira ergonômica;Mobiliário;3;1290,00
+14/06/2026;PED-1859;Cliente 045;Nordeste;Headset USB;Periféricos;2;199,50
+14/06/2026;PED-1859;Cliente 045;Nordeste;"Monitor 24"" Full HD";Monitores;3;899,00
+17/06/2026;PED-1860;Cliente 029;Sudeste;Cadeira ergonômica;Mobiliário;1;1290,00
+20/06/2026;PED-1861;Cliente 012;Nordeste;Mouse sem fio;Periféricos;4;119,90
+20/06/2026;PED-1861;Cliente 012;Nordeste;"Monitor 27"" QHD";Monitores;1;1649,00
+20/06/2026;PED-1861;Cliente 012;Nordeste;SSD NVMe 1 TB;Armazenamento;2;449,00
+07/06/2026;PED-1862;Cliente 008;Norte;Cadeira ergonômica;Mobiliário;3;1290,00
+28/06/2026;PED-1863;Cliente 049;Norte;"Monitor 24"" Full HD";Monitores;3;899,00
+28/06/2026;PED-1863;Cliente 049;Norte;Notebook i5 16 GB;Computadores;1;4299,00
+28/06/2026;PED-1863;Cliente 049;Norte;Cadeira ergonômica;Mobiliário;2;1290,00
+31/02/2026;PED-ERRO1;Cliente 001;Sul;Mouse sem fio;Periféricos;1;119,90
+01/06/2026;PED-ERRO2;Cliente 002;Sul;Mouse sem fio;Periféricos;-2;119,90
+02/06/2026;PED-1705;Cliente 059;Nordeste;HD externo 2 TB;Armazenamento;1;529,90

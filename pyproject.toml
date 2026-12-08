@@ -1,0 +1,16 @@
+[project]
+name = "relatorio-vendas"
+version = "1.0.0"
+description = "Gera relatórios de vendas em Excel e HTML a partir de arquivos CSV"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "openpyxl>=3.1", "matplotlib>=3.8"]
+
+[project.scripts]
+relatorio-vendas = "relatorio_vendas.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
